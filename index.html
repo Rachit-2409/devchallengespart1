@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>devChallenges.io | Minimal Blog Card</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+:root{
+  --title_font : 18px;
+  --body_font : 14px;
+  --small_font : 12px;
+  --tag_font : 10px;
+
+
+  --tag_color : #7C19EE;
+  --tag_bgcolor : #F2EAFD;
+  --text_color : #394150;
+  --title_color : #20293A;
+  --img_bg : #F6D8D1;
+  --shadow_color : #E5EAF0;
+}
+
+      * {
+         font-family: "Sora", sans-serif;
+        margin: 0;
+        padding: 0;
+        /* box-sizing: border-box; */
+      }
+
+      body {
+        height: 100vh;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+
+      #mastercard{
+        width: 336px;
+        padding: 20px;
+        box-shadow: 5px 10px 10px var(--shadow_color);
+        border-radius: var(--title_font);
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+      }
+      #imgblock{
+        height: 152px;
+        width: 100%;
+        background: var(--img_bg);
+        margin-bottom: 16px;
+        border-radius: var(--tag_font);
+        background-image: url('./resources/Cactus.jpg');
+        background-position: center bottom;
+      }
+      #tag{
+        background: var(--tag_bgcolor);
+        color: var(--tag_color);
+        padding: 6px 16px;
+        font-size: var(--small_font);
+        font-weight: 600;
+        border-radius: var(--title_font);
+        margin-bottom: 16px;
+        display: inline-block;
+      }
+      #title{
+        font-size: var(--title_font);
+        color: var(--title_color);
+        margin-bottom: 6px;
+      }
+      #content{
+        font-size: var(--body_font);
+        color: var(--text_color);
+        margin-bottom: 20px;
+        font-weight: 400;
+      }
+      hr{
+        background: var(--shadow_color);
+        width: 100%;
+        display: inline-block;
+        margin-bottom: 20px;
+      }
+      #author{
+        font-size: var(--small_font);
+        font-weight: 500;
+        color: var(--text_color);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Design
+
+  Embracing Minimalism
+
+  From minimalist sculptures to minimalist paintings, this blog will inspire you to appreciate the beauty that lies in simplicity.
+
+  Annie Spratt -->
+
+    <div class="author-info">
+      Coded by <a href="https://www.linkedin.com/in/rachitgupta2409/" target="_blank">Rachit Gupta</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+    <div id="mastercard">
+        <div id="imgblock">
+
+        </div>
+        <span id="tag">
+            Design
+        </span>
+        <h1 id="title">Embracing Minimalism</h1>
+        <p id="content">From minimalist sculptures to minimalist paintings, this blog will inspire you to appreciate the beauty that lies in simplicity.</p>
+        <hr>
+        <span id="author">Annie Spratt</span>
+    </div>
+  </body>
+</html>
